@@ -1,66 +1,92 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:2575FC&height=220&section=header&text=Gianfranco%20Hernandez&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Game%20Developer%20%C2%B7%20PixiJS%20%26%20Unity%20%C2%B7%20Technical%20Artist&descSize=20&descAlignY=58&animation=fadeIn" />
+
 <div align="center">
 
-# Gianfranco Hernandez 🕹️
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+slot+games+with+PixiJS+%2B+TypeScript;VR+training+simulators+in+Unity;Shaders%2C+VFX+%26+tech+art+pipelines;Co-founder+%40+Naked+Dog+%F0%9F%90%95" alt="Typing SVG" /></a>
 
-**Game Developer · PixiJS & Unity · TypeScript · Web Game Development · Technical Artist**
-
-Lima, Perú · Co-founder of [Naked Dog](https://naked-dog.itch.io/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianfranco-hernandez/)
-[![itch.io](https://img.shields.io/badge/Naked_Dog_on_itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://naked-dog.itch.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianfranco-hernandez/)
+[![itch.io](https://img.shields.io/badge/Naked_Dog-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://naked-dog.itch.io/)
+![Location](https://img.shields.io/badge/Lima,_Per%C3%BA-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
----
+## 👾 About me
 
-I'm a game developer with a strong technical foundation and a creative mindset. I combine programming and design thinking to build scalable systems, solid mechanics and optimized solutions — from browser games in **PixiJS + TypeScript** to **Unity** titles, VR training sims and custom shaders.
+I'm a game developer with a strong technical foundation and a creative mindset. I combine programming and design thinking to build **scalable systems, solid mechanics and optimized solutions** — and I love the space where code meets visuals.
 
-I'm driven by challenging projects that push innovation and technical growth.
+- 🎰 Currently building **browser slot games** with **PixiJS + TypeScript** at **GDP Studios**
+- 🐕 Co-founder, producer & developer at **[Naked Dog](https://naked-dog.itch.io/)**, an indie studio from Perú
+- 🥽 Built **VR and desktop training simulators** in Unity at **TrainBeyond**
+- 🎨 Former **Lead Technical Artist** — shaders, VFX, tools and asset pipelines
+- 🏆 **GameJamPlus finalist** with Prismonaut
+- 🌎 Spanish · English
 
-## 🎮 Games
+## 🧩 What I build
 
-| | |
-|---|---|
-| **[Prismonaut](https://naked-dog.itch.io/prismonaut)** | Puzzle game built in Unity (C#) at Naked Dog. 🎖️ **Finalist at GameJamPlus** — first version shipped in 48 hours, later showcased at **Peru Game Show V2** and **Neonet Fest**. I led planning and production and built the core systems, mechanics and puzzle logic. |
-| **Gin Rummy Super** | Mobile card game built with Cocos2D at Zarzilla Games — tools, shaders and asset pipeline. |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🎰 Web Slot Games</h3>
+      <p align="center"><b>PixiJS · TypeScript · Vite · Spine</b></p>
+      Production slot games for the browser: reels, game states, event-driven systems, Spine animations, VFX and rendering/asset-loading optimization.
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🥽 VR & Simulation</h3>
+      <p align="center"><b>Unity · C# · XR</b></p>
+      Interactive training modules and simulators for VR and desktop — turning real training requirements into hands-on experiences that run smoothly.
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">✨ Technical Art</h3>
+      <p align="center"><b>Shaders · VFX · Tools</b></p>
+      Custom shaders and effects, pipeline tools and automation, and technical standards that keep art looking great and performing well.
+    </td>
+  </tr>
+</table>
+
+## 🎮 Featured games
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://naked-dog.itch.io/prismonaut"><img src="https://img.itch.zone/aW1nLzIzMTU2NDk3LnBuZw==/original/PBOqtR.png" width="100%" alt="Prismonaut" /></a>
+      <h3><a href="https://naked-dog.itch.io/prismonaut">Prismonaut</a></h3>
+      <img src="https://img.shields.io/badge/GameJamPlus-Finalist-F59E0B?style=flat-square" /> <img src="https://img.shields.io/badge/Unity-C%23-000000?style=flat-square&logo=unity&logoColor=white" />
+      <p>Puzzle-platformer metroidvania: guide Prismo through a strange 2D world with an AI that has fragmented memories. First version made in 48 hours, later showcased at <b>Peru Game Show V2</b> and <b>Neonet Fest</b>.</p>
+      <p><i>My role:</i> production lead, plus core systems, gameplay mechanics, puzzle logic and optimization.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://naked-dog.itch.io/antarki"><img src="https://img.itch.zone/aW1nLzIyMTQ5OTM1LnBuZw==/original/ooL6sx.png" width="100%" alt="Antarki" /></a>
+      <h3><a href="https://naked-dog.itch.io/antarki">Antarki</a></h3>
+      <img src="https://img.shields.io/badge/Game_Jam-4_days-10B981?style=flat-square" /> <img src="https://img.shields.io/badge/2D-Runner-6366F1?style=flat-square" />
+      <p>2D runner where you play an elite <i>chasqui</i> carrying the Inca's message across the Tahuantinsuyo — run ancient roads, glide over mountains and dodge storms.</p>
+      <p>Built in just 4 days during an internal jam as a tribute to Andean culture.</p>
+    </td>
+  </tr>
+</table>
 
 ## 💼 Experience
 
-- **Semi-Senior Game Developer** · GDP Studios · *2026 – present*<br>
-  Browser-based slot games with PixiJS, TypeScript and Vite: gameplay systems, event-driven architecture, Spine animations, VFX and rendering optimization.
-- **Co-Founder · Producer & Developer** · Naked Dog · *2024 – present*<br>
-  Scope, roadmap and team coordination for Prismonaut, plus core gameplay programming in Unity.
-- **Game Developer** · TrainBeyond · *2025 – 2026*<br>
-  Unity training modules for VR and desktop simulation.
-- **Lead Technical Artist** · Zarzilla Games · *2025*<br>
-  **Technical Artist** · Zarzilla Games · *2023 – 2025*<br>
-  Cocos2D pipelines, internal tools, custom shaders and VFX, technical standards for asset integration.
+| | Role | Highlights |
+|:-:|---|---|
+| 🎰 | **Semi-Senior Game Developer**<br><sub>GDP Studios · 2026 – present</sub> | Slot games for the browser in **PixiJS, TypeScript and Vite**. Gameplay systems, reusable event-driven components, Spine and VFX integration, rendering and resource optimization. |
+| 🐕 | **Co-Founder · Producer & Developer**<br><sub>Naked Dog · 2024 – present</sub> | Co-founded the studio and led **Prismonaut** from scope and roadmap to publishing. Built core systems and puzzle logic in **Unity (C#)**. |
+| 🥽 | **Game Developer**<br><sub>TrainBeyond · 2025 – 2026</sub> | **VR and desktop training simulators** in Unity. Integrated 3D assets, animation and UI into real-time environments, working with designers and subject-matter experts. |
+| ✨ | **Lead Technical Artist**<br><sub>Zarzilla Games · 2025</sub> | Led tech art workflows in **Cocos2D** on *Gin Rummy Super*. Set asset-integration standards and built internal validation tools. |
+| 🎨 | **Technical Artist**<br><sub>Zarzilla Games · 2023 – 2025</sub> | Custom shaders, VFX and pipeline automation scripts. Technical support for remote art teams. |
 
-## 🛠️ Stack
+## 🛠️ Tech stack
 
-**Web games** &nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PixiJS](https://img.shields.io/badge/PixiJS-E72264?style=flat-square&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Spine](https://img.shields.io/badge/Spine-FF4000?style=flat-square&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,vite,nodejs,html,css&perline=6" /><br/>
+  <img src="https://skillicons.dev/icons?i=unity,cs,git,github,githubactions&perline=6" />
+</p>
 
-**Engines** &nbsp;
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Cocos](https://img.shields.io/badge/Cocos2D-55C2E1?style=flat-square&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/PixiJS-E72264?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spine-FF4000?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cocos2D-55C2E1?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/VR_%2F_XR-111827?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/Shaders_%26_VFX-7C3AED?style=for-the-badge&logoColor=white" />
+</p>
 
-**Tech art** &nbsp;
-![Shaders](https://img.shields.io/badge/Shaders_%28HLSL%2FGLSL%29-5C2D91?style=flat-square&logoColor=white)
-![VFX](https://img.shields.io/badge/VFX-8A2BE2?style=flat-square&logoColor=white)
-![VR](https://img.shields.io/badge/VR-222222?style=flat-square&logoColor=white)
-![Tools](https://img.shields.io/badge/Pipeline_Tools-444444?style=flat-square&logoColor=white)
-
-**Workflow** &nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-<div align="center"><sub>Toulouse Lautrec · ES / EN</sub></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2575FC,100:6A11CB&height=120&section=footer" />
