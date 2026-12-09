@@ -1,8 +1,8 @@
-<img width="100%" src="./assets/banner-v2.svg" alt="Gianfranco Hernandez — Game Developer" />
+<img width="100%" src="./assets/banner-v3.svg" alt="Gianfranco Hernandez — Game Developer" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+slot+games+with+PixiJS+%2B+TypeScript;VR+training+simulators+in+Unity;Shaders%2C+VFX+%26+tech+art+pipelines;Co-founder+%40+Naked+Dog+%F0%9F%90%95" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+slot+games+with+PixiJS+%2B+TypeScript;Web+apps+with+React+%2B+Supabase;VR+training+simulators+in+Unity;Shaders%2C+VFX+%26+tech+art+pipelines;Co-founder+%40+Naked+Dog+%F0%9F%90%95" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianfranco-hernandez/)
 [![itch.io](https://img.shields.io/badge/Naked_Dog-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://naked-dog.itch.io/)
@@ -16,6 +16,7 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
 
 - 🎰 Currently building **browser slot games** with **PixiJS + TypeScript** at **GDP Studios**
 - 🐕 Co-founder, producer & developer at **[Naked Dog](https://naked-dog.itch.io/)**, an indie studio from Perú
+- 🌐 Building **web apps** with **React + TypeScript** — latest: [Len Len](https://len-len.vercel.app/)
 - 🥽 Built **VR and desktop training simulators** in Unity at **TrainBeyond**
 - 🎨 Former **Lead Technical Artist** — shaders, VFX, tools and asset pipelines
 - 🏆 **GameJamPlus finalist** with Prismonaut
@@ -26,9 +27,9 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center">🎰 Web Slot Games</h3>
-      <p align="center"><b>PixiJS · TypeScript · Vite · Spine</b></p>
-      Production slot games for the browser: reels, game states, event-driven systems, Spine animations, VFX and rendering/asset-loading optimization.
+      <h3 align="center">🌐 Web Games & Apps</h3>
+      <p align="center"><b>PixiJS · React · TypeScript · Vite</b></p>
+      Production slot games for the browser with PixiJS and Spine, plus fast, responsive web apps and sites in React — from game states and VFX to SEO and deploy.
     </td>
     <td width="33%" valign="top">
       <h3 align="center">🥽 VR & Simulation</h3>
@@ -64,6 +65,28 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
   </tr>
 </table>
 
+## 🌐 Web projects
+
+<table>
+  <tr>
+    <td width="45%" valign="middle">
+      <a href="https://len-len.vercel.app/"><img src="https://len-len.vercel.app/og-image.jpg" width="100%" alt="Len Len website" /></a>
+    </td>
+    <td width="55%" valign="top">
+      <h3><a href="https://len-len.vercel.app/">Len Len</a> — creator portfolio</h3>
+      <a href="https://len-len.vercel.app/"><img src="https://img.shields.io/badge/Live_site-len--len.vercel.app-EC4899?style=flat-square&logo=vercel&logoColor=white" /></a>
+      <p>Portfolio website for a cosplay & beauty content creator: about, stats, portfolio and a collaboration contact flow for brands.</p>
+      <ul>
+        <li>Bilingual <b>ES / EN</b></li>
+        <li>Portfolio media served from <b>Supabase</b> storage</li>
+        <li>SEO-ready: Open Graph, canonical & hreflang tags</li>
+        <li>Deployed on <b>Vercel</b> with Web Analytics</li>
+      </ul>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
 ## 💼 Experience
 
 | | Role | Highlights |
@@ -77,8 +100,8 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vite,nodejs,html,css&perline=6" /><br/>
-  <img src="https://skillicons.dev/icons?i=unity,cs,git,github,githubactions&perline=6" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,html,css&perline=7" /><br/>
+  <img src="https://skillicons.dev/icons?i=unity,cs,supabase,vercel,git,github,githubactions&perline=7" />
 </p>
 
 <p align="center">
