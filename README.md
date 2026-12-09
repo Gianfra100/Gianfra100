@@ -1,8 +1,8 @@
-<img width="100%" src="./assets/banner-v3.svg" alt="Gianfranco Hernandez — Game Developer" />
+<img width="100%" src="./assets/banner-v4.svg" alt="Gianfranco Hernandez — Game Developer" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+slot+games+with+PixiJS+%2B+TypeScript;Web+apps+with+React+%2B+Supabase;VR+training+simulators+in+Unity;Shaders%2C+VFX+%26+tech+art+pipelines;Co-founder+%40+Naked+Dog+%F0%9F%90%95" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&width=600&lines=Building+slot+games+with+PixiJS+%2B+TypeScript;Web+apps+with+React+%2B+Supabase;2D+games+%26+puzzle+mechanics+in+Unity;Shaders%2C+VFX+%26+tech+art+pipelines;Co-founder+%40+Naked+Dog+%F0%9F%90%95" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianfranco-hernandez/)
 [![itch.io](https://img.shields.io/badge/Naked_Dog-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://naked-dog.itch.io/)
@@ -17,8 +17,8 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
 - 🎰 Currently building **browser slot games** with **PixiJS + TypeScript** at **GDP Studios**
 - 🐕 Co-founder, producer & developer at **[Naked Dog](https://naked-dog.itch.io/)**, an indie studio from Perú
 - 🌐 Building **web apps** with **React + TypeScript** — latest: [Len Len](https://len-len.vercel.app/)
-- 🥽 Built **VR and desktop training simulators** in Unity at **TrainBeyond**
 - 🎨 Former **Lead Technical Artist** — shaders, VFX, tools and asset pipelines
+- 🥽 Also built VR & desktop training simulators in Unity at TrainBeyond
 - 🏆 **GameJamPlus finalist** with Prismonaut
 - 🌎 Spanish · English
 
@@ -32,9 +32,9 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
       Production slot games for the browser with PixiJS and Spine, plus fast, responsive web apps and sites in React — from game states and VFX to SEO and deploy.
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🥽 VR & Simulation</h3>
-      <p align="center"><b>Unity · C# · XR</b></p>
-      Interactive training modules and simulators for VR and desktop — turning real training requirements into hands-on experiences that run smoothly.
+      <h3 align="center">🎮 2D Games in Unity</h3>
+      <p align="center"><b>Unity · C# · 2D · Mobile</b></p>
+      Puzzle-platformers and runners: core gameplay systems, mechanics and puzzle logic, tuned for stable FPS on mobile. Also experienced with VR and desktop simulations.
     </td>
     <td width="33%" valign="top">
       <h3 align="center">✨ Technical Art</h3>
@@ -93,7 +93,7 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
 |:-:|---|---|
 | 🎰 | **Semi-Senior Game Developer**<br><sub>GDP Studios · 2026 – present</sub> | Slot games for the browser in **PixiJS, TypeScript and Vite**. Gameplay systems, reusable event-driven components, Spine and VFX integration, rendering and resource optimization. |
 | 🐕 | **Co-Founder · Producer & Developer**<br><sub>Naked Dog · 2024 – present</sub> | Co-founded the studio and led **Prismonaut** from scope and roadmap to publishing. Built core systems and puzzle logic in **Unity (C#)**. |
-| 🥽 | **Game Developer**<br><sub>TrainBeyond · 2025 – 2026</sub> | **VR and desktop training simulators** in Unity. Integrated 3D assets, animation and UI into real-time environments, working with designers and subject-matter experts. |
+| 🥽 | **Game Developer**<br><sub>TrainBeyond · 2025 – 2026</sub> | VR and desktop training simulators in Unity. Integrated 3D assets, animation and UI into real-time environments, working with designers and subject-matter experts. |
 | ✨ | **Lead Technical Artist**<br><sub>Zarzilla Games · 2025</sub> | Led tech art workflows in **Cocos2D** on *Gin Rummy Super*. Set asset-integration standards and built internal validation tools. |
 | 🎨 | **Technical Artist**<br><sub>Zarzilla Games · 2023 – 2025</sub> | Custom shaders, VFX and pipeline automation scripts. Technical support for remote art teams. |
 
@@ -108,7 +108,6 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
   <img src="https://img.shields.io/badge/PixiJS-E72264?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Spine-FF4000?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Cocos2D-55C2E1?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/VR_%2F_XR-111827?style=for-the-badge&logo=meta&logoColor=white" />
   <img src="https://img.shields.io/badge/Shaders_%26_VFX-7C3AED?style=for-the-badge&logoColor=white" />
 </p>
 
