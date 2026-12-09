@@ -1,46 +1,67 @@
-<h1 align="center">Hi, I'm Gianfra 🕹️</h1>
-<h3 align="center">Game Developer · Web & Unity Developer · Technical Artist</h3>
+<div align="center">
 
-<p align="center">
-  I build games and interactive experiences in Unity — from gameplay code to shaders and build pipelines.
-  <br/>
-  <i>Desarrollador de videojuegos · Lima, Perú (GMT-5) · ES / EN</i>
-</p>
+# Gianfranco Hernandez 🕹️
+
+**Game Developer · PixiJS & Unity · TypeScript · Web Game Development · Technical Artist**
+
+Lima, Perú · Co-founder of [Naked Dog](https://naked-dog.itch.io/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianfranco-hernandez/)
+[![itch.io](https://img.shields.io/badge/Naked_Dog_on_itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://naked-dog.itch.io/)
+
+</div>
 
 ---
 
-### 🎮 What I do
+I'm a game developer with a strong technical foundation and a creative mindset. I combine programming and design thinking to build scalable systems, solid mechanics and optimized solutions — from browser games in **PixiJS + TypeScript** to **Unity** titles, VR training sims and custom shaders.
 
-- **Game development in Unity** — 2D/3D gameplay systems, mobile and VR
-- **Technical art** — URP shaders (HLSL / Shader Graph), VFX, rendering optimization
-- **Web for games** — interactive sites, WebGL builds and game-focused web tools
-- **Build automation** — multiplatform CI with GitHub Actions + GameCI
+I'm driven by challenging projects that push innovation and technical growth.
 
-### 🚀 Featured work
+## 🎮 Games
 
-| Project | Description |
+| | |
 |---|---|
-| **PrismoNaut** *(in development)* | 2D mobile game in Unity, tuned for stable 60 FPS, broad Android support and low battery use on Android/iOS. |
-| **WaterVR_URP** | Water shader for Unity URP adapted to VR Single Pass Instanced — animated normals, reflection/refraction distortion, Fresnel and fog, with refractive / reflective / simple modes. |
-| **Unity Multiplatform CI** | GitHub Actions + GameCI pipeline building Unity 6 projects for Windows, Linux, macOS, Android, iOS and WebGL, with Library caching. |
-| [**SandaGameJam**](https://github.com/Gianfra100/SandaGameJam) | Game jam project built in Unity (C#). |
+| **[Prismonaut](https://naked-dog.itch.io/prismonaut)** | Puzzle game built in Unity (C#) at Naked Dog. 🎖️ **Finalist at GameJamPlus** — first version shipped in 48 hours, later showcased at **Peru Game Show V2** and **Neonet Fest**. I led planning and production and built the core systems, mechanics and puzzle logic. |
+| **[Antarki](https://naked-dog.itch.io/antarki)** | Naked Dog project. |
+| **Gin Rummy Super** | Mobile card game built with Cocos2D at Zarzilla Games — tools, shaders and asset pipeline. |
 
-### 🛠️ Tech stack
+## 💼 Experience
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![HLSL](https://img.shields.io/badge/HLSL%20%2F%20Shaders-5C2D91?style=for-the-badge&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+- **Semi-Senior Game Developer** · GDP Studios · *2026 – present*<br>
+  Browser-based slot games with PixiJS, TypeScript and Vite: gameplay systems, event-driven architecture, Spine animations, VFX and rendering optimization.
+- **Co-Founder · Producer & Developer** · Naked Dog · *2024 – present*<br>
+  Scope, roadmap and team coordination for Prismonaut, plus core gameplay programming in Unity.
+- **Game Developer** · TrainBeyond · *2025 – 2026*<br>
+  Unity training modules for VR and desktop simulation.
+- **Lead Technical Artist** · Zarzilla Games · *2025*<br>
+  **Technical Artist** · Zarzilla Games · *2023 – 2025*<br>
+  Cocos2D pipelines, internal tools, custom shaders and VFX, technical standards for asset integration.
 
-**Platforms:** Android · iOS · WebGL · Windows · macOS · Linux · VR
+## 🛠️ Stack
 
-### 📊 GitHub stats
+**Web games** &nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PixiJS](https://img.shields.io/badge/PixiJS-E72264?style=flat-square&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spine](https://img.shields.io/badge/Spine-FF4000?style=flat-square&logoColor=white)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gianfra100&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gianfra100&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
+**Engines** &nbsp;
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Cocos](https://img.shields.io/badge/Cocos2D-55C2E1?style=flat-square&logoColor=white)
+
+**Tech art** &nbsp;
+![Shaders](https://img.shields.io/badge/Shaders_%28HLSL%2FGLSL%29-5C2D91?style=flat-square&logoColor=white)
+![VFX](https://img.shields.io/badge/VFX-8A2BE2?style=flat-square&logoColor=white)
+![VR](https://img.shields.io/badge/VR-222222?style=flat-square&logoColor=white)
+![Tools](https://img.shields.io/badge/Pipeline_Tools-444444?style=flat-square&logoColor=white)
+
+**Workflow** &nbsp;
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+<div align="center"><sub>Toulouse Lautrec · ES / EN</sub></div>
