@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/banner.svg?v=2" alt="Gianfranco Hernandez — Game Developer" />
+<img width="100%" src="./assets/banner-v2.svg" alt="Gianfranco Hernandez — Game Developer" />
 
 <div align="center">
 
