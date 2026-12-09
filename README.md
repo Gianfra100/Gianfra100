@@ -22,7 +22,6 @@ I'm driven by challenging projects that push innovation and technical growth.
 | | |
 |---|---|
 | **[Prismonaut](https://naked-dog.itch.io/prismonaut)** | Puzzle game built in Unity (C#) at Naked Dog. 🎖️ **Finalist at GameJamPlus** — first version shipped in 48 hours, later showcased at **Peru Game Show V2** and **Neonet Fest**. I led planning and production and built the core systems, mechanics and puzzle logic. |
-| **[Antarki](https://naked-dog.itch.io/antarki)** | Naked Dog project. |
 | **Gin Rummy Super** | Mobile card game built with Cocos2D at Zarzilla Games — tools, shaders and asset pipeline. |
 
 ## 💼 Experience
