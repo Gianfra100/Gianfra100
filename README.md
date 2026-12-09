@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:2575FC&height=220&section=header&text=Gianfranco%20Hernandez&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Game%20Developer%20%C2%B7%20PixiJS%20%26%20Unity%20%C2%B7%20Technical%20Artist&descSize=20&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="./assets/banner.svg" alt="Gianfranco Hernandez — Game Developer" />
 
 <div align="center">
 
@@ -89,4 +89,4 @@ I'm a game developer with a strong technical foundation and a creative mindset. 
   <img src="https://img.shields.io/badge/Shaders_%26_VFX-7C3AED?style=for-the-badge&logoColor=white" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2575FC,100:6A11CB&height=120&section=footer" />
+<img width="100%" src="./assets/footer.svg" />
